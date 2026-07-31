@@ -22,8 +22,6 @@ and the [8.1.3.1 release](https://github.com/rails/rails/releases/tag/v8.1.3.1).
 
 
 
-Uploading export-1785516516841.mp4…
-
 
 ## Why this PoC is useful
 
