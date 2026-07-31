@@ -16,6 +16,15 @@ Primary references:
 the [Ethiack technical write-up](https://ethiack.com/info-hub/research/kindarails2shell-how-a-matlab-file-reads-your-secrets-and-pops-a-shell-on-ruby-on-rails),
 and the [8.1.3.1 release](https://github.com/rails/rails/releases/tag/v8.1.3.1).
 
+
+## Demo
+
+
+
+
+Uploading export-1785516516841.mp4…
+
+
 ## Why this PoC is useful
 
 `kr2s.py` contains the complete client in one file:
