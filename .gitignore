@@ -1,0 +1,35 @@
+# research scratch / captured payloads (regenerate via research/craft.py)
+research/payloads*/
+research/t4/
+research/t5/
+research/t6/
+research/known/
+lab/docker-compose.override.yml
+lab/app/storage/
+lab/app/tmp/
+lab/app/log/
+
+# local AI assistants and editor metadata
+.claude/
+.claudeignore
+CLAUDE.md
+.clade/
+.cursor/
+.cursorignore
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.codex/
+AGENTS.md
+.github/copilot-instructions.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# os
+.DS_Store

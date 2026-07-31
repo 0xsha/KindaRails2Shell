@@ -1,0 +1,21 @@
+services:
+  rails:
+    build:
+      context: ./app
+      args:
+        RAILS_VERSION: ${RAILS_VERSION:-8.1.3}
+    image: kr2s-rails:${RAILS_VERSION:-8.1.3}
+    ports:
+      - "127.0.0.1:${LAB_PORT:-3000}:3000"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 256
+    mem_limit: 1536m
+    cpus: 2
+    environment:
+      LAB_HOST: "127.0.0.1:${LAB_PORT:-3000}"
+      LAB_CANARY: "KR2S{environ-read-confirmed}"
+      AWS_SECRET_ACCESS_KEY: "lab-fake-aws-secret-do-not-use"
+      DATABASE_PASSWORD: "lab-fake-db-password"
