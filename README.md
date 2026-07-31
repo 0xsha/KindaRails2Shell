@@ -20,7 +20,7 @@ and the [8.1.3.1 release](https://github.com/rails/rails/releases/tag/v8.1.3.1).
 ## Demo
 
 
-
+https://github.com/user-attachments/assets/fdcb5651-c1d1-4bc4-b322-8f1205b09635
 
 
 ## Why this PoC is useful
